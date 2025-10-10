@@ -1,9 +1,9 @@
 /* Top Blue Bar Styles */
 .header-top-bar {
-  background-color: #1e4a72;
+  background-color: #003366; /* color más cercano al original Alkosto */
   color: #ffffff;
-  font-size: 12px;
-  height: 32px;
+  font-size: 13px;
+  height: 36px;
   display: flex;
   align-items: center;
   width: 100%;
@@ -35,14 +35,14 @@
 .header-top-nav a {
   color: #ffffff;
   text-decoration: none;
-  font-size: 12px;
-  font-weight: 400;
+  font-size: 13px;
+  font-weight: 500;
   display: flex;
   align-items: center;
-  gap: 4px;
-  padding: 4px 8px;
+  gap: 6px;
+  padding: 6px 10px;
   border-radius: 3px;
-  transition: all 0.2s ease;
+  transition: all 0.12s ease;
 }
 
 .header-top-nav a:hover {

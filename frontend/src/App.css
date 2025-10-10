@@ -1,4 +1,14 @@
 /* --- Estilos Globales --- */
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-main {
+  flex: 1;
+}
+
 body {
     font-family: 'Montserrat', sans-serif;
     margin: 0;
@@ -27,6 +37,7 @@ ul {
     padding: 10px 20px;
     background-color: #fff;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border-radius: 6px;
 }
 
 .header-primary__center {
@@ -70,7 +81,7 @@ ul {
 .header-primary__search .form-control {
     width: 100%;
     padding: 10px 40px 10px 15px;
-    border-radius: 20px;
+    border-radius: 8px;
     border: 1px solid #ccc;
     background-color: #f7f7f7;
 }

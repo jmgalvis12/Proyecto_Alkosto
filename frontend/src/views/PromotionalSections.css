@@ -1,0 +1,255 @@
+/* Promotional Sections Styles - Réplica de www.alkosto.com */
+
+.promotional-sections {
+  background-color: #f8f9fa;
+  padding: 40px 0;
+}
+
+.promotional-sections__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+.promotional-section {
+  background-color: #ffffff;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.promotional-section:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.promotional-section__content {
+  display: flex;
+  align-items: center;
+  min-height: 200px;
+}
+
+.promotional-section__text {
+  flex: 1;
+  padding: 40px;
+}
+
+.promotional-section__title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #003366;
+  margin: 0 0 16px 0;
+  line-height: 1.2;
+}
+
+.promotional-section__subtitle {
+  font-size: 1.1rem;
+  color: #666666;
+  margin: 0 0 24px 0;
+  line-height: 1.4;
+}
+
+.promotional-section__button {
+  display: inline-block;
+  background-color: #e95e27;
+  color: #ffffff;
+  padding: 12px 24px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.promotional-section__button:hover {
+  background-color: #d14d1f;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(233, 94, 39, 0.3);
+}
+
+.promotional-section__image {
+  flex: 1;
+  max-width: 50%;
+}
+
+.promotional-section__image img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.promotional-section__image a:hover img {
+  transform: scale(1.05);
+}
+
+/* Estilos específicos por tipo */
+.promotional-section--featured {
+  background: linear-gradient(135deg, #003366 0%, #e95e27 100%);
+  color: #ffffff;
+}
+
+.promotional-section--featured .promotional-section__title {
+  color: #ffffff;
+}
+
+.promotional-section--featured .promotional-section__subtitle {
+  color: #ffffff;
+  opacity: 0.9;
+}
+
+.promotional-section--featured .promotional-section__button {
+  background-color: #ffffff;
+  color: #003366;
+}
+
+.promotional-section--featured .promotional-section__button:hover {
+  background-color: #f0f0f0;
+  color: #003366;
+}
+
+.promotional-section--special {
+  background: linear-gradient(135deg, #8B0000 0%, #DC143C 100%);
+  color: #ffffff;
+}
+
+.promotional-section--special .promotional-section__title {
+  color: #ffffff;
+}
+
+.promotional-section--special .promotional-section__subtitle {
+  color: #ffffff;
+  opacity: 0.9;
+}
+
+.promotional-section--seasonal {
+  background: linear-gradient(135deg, #006400 0%, #32CD32 100%);
+  color: #ffffff;
+}
+
+.promotional-section--seasonal .promotional-section__title {
+  color: #ffffff;
+}
+
+.promotional-section--seasonal .promotional-section__subtitle {
+  color: #ffffff;
+  opacity: 0.9;
+}
+
+.promotional-section--seasonal .promotional-section__button {
+  background-color: #ffffff;
+  color: #006400;
+}
+
+.promotional-section--seasonal .promotional-section__button:hover {
+  background-color: #f0f0f0;
+  color: #006400;
+}
+
+/* Sección especial Hiperofertas */
+.promotional-section--hiperofertas {
+  background: linear-gradient(135deg, #FF6B35 0%, #F7931E 100%);
+  color: #ffffff;
+}
+
+.promotional-section--hiperofertas .promotional-section__content {
+  justify-content: center;
+  text-align: center;
+  flex-direction: column;
+  padding: 40px;
+}
+
+.hiperofertas-logo {
+  max-width: 300px;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .promotional-sections {
+    padding: 20px 0;
+  }
+  
+  .promotional-sections__container {
+    padding: 0 16px;
+    gap: 30px;
+  }
+  
+  .promotional-section__content {
+    flex-direction: column;
+    min-height: auto;
+  }
+  
+  .promotional-section__text {
+    padding: 30px 20px;
+    text-align: center;
+  }
+  
+  .promotional-section__title {
+    font-size: 1.5rem;
+  }
+  
+  .promotional-section__subtitle {
+    font-size: 1rem;
+  }
+  
+  .promotional-section__image {
+    max-width: 100%;
+  }
+  
+  .hiperofertas-logo {
+    max-width: 200px;
+  }
+}
+
+@media (max-width: 480px) {
+  .promotional-section__text {
+    padding: 20px 16px;
+  }
+  
+  .promotional-section__title {
+    font-size: 1.3rem;
+  }
+  
+  .promotional-section__subtitle {
+    font-size: 0.9rem;
+  }
+  
+  .promotional-section__button {
+    padding: 10px 20px;
+    font-size: 12px;
+  }
+}
+
+/* Animaciones */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.promotional-section {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.promotional-section:nth-child(even) .promotional-section__content {
+  flex-direction: row-reverse;
+}
+
+@media (max-width: 768px) {
+  .promotional-section:nth-child(even) .promotional-section__content {
+    flex-direction: column;
+  }
+}

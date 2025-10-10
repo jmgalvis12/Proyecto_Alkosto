@@ -79,4 +79,4 @@ cd frontend && npm start
 
 **Reorganización completada:** 9 de septiembre de 2025  
 **Nueva estructura:** Monorepo frontend/backend  
-**Mantenido por:** Equipo Desarrollo Alkosto React
+**Mantenido por:** Equipo Desarrollo Los Desprogramadores

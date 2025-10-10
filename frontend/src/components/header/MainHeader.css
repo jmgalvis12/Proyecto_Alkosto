@@ -2,6 +2,7 @@
 .header-main {
   background-color: #ffffff;
   border-bottom: 1px solid #e0e0e0;
+  box-shadow: 0 1px 0 rgba(0,0,0,0.03);
 }
 
 .header-main__container {
@@ -11,7 +12,8 @@
   max-width: 1200px;
   margin: 0 auto;
   padding: 0 20px;
-  height: 80px;
+  height: 88px; /* ligeramente más alto para imitar nuevo header */
+  gap: 16px;
 }
 
 /* Responsive Design */
