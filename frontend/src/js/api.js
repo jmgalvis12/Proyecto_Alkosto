@@ -1,4 +1,4 @@
-const API_URL = "http://127.0.0.1:5000"; // URL del backend Flask
+const API_URL = "http://127.0.0.1:5000"; // URL del backend Django
 
 // Obtener productos desde backend
 async function getProductos() {

@@ -1,0 +1,280 @@
+.login-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10000;
+  padding: 20px;
+}
+
+.login-modal {
+  background: white;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 440px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+  animation: modalSlideIn 0.3s ease-out;
+}
+
+@keyframes modalSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.login-modal__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 24px 0 24px;
+  border-bottom: 1px solid #e0e0e0;
+  margin-bottom: 24px;
+}
+
+.login-modal__title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #003366;
+  margin: 0;
+}
+
+.login-modal__close {
+  background: none;
+  border: none;
+  padding: 8px;
+  cursor: pointer;
+  color: #666;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.login-modal__close:hover {
+  background: #f5f5f5;
+  color: #003366;
+}
+
+.login-modal__content {
+  padding: 0 24px 24px 24px;
+}
+
+.login-modal__subtitle {
+  color: #666;
+  font-size: 14px;
+  margin: 0 0 24px 0;
+  line-height: 1.5;
+}
+
+.login-form {
+  margin-bottom: 24px;
+}
+
+.login-form__field {
+  margin-bottom: 16px;
+}
+
+.login-form__input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: all 0.2s ease;
+  background: #fafafa;
+}
+
+.login-form__input:focus {
+  outline: none;
+  border-color: #003366;
+  background: white;
+}
+
+.login-form__input::placeholder {
+  color: #999;
+}
+
+.login-form__submit {
+  width: 100%;
+  background: #e53935;
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.login-form__submit:hover {
+  background: #d32f2f;
+  transform: translateY(-1px);
+}
+
+.login-modal__divider {
+  text-align: center;
+  position: relative;
+  margin: 24px 0;
+  color: #999;
+  font-size: 14px;
+}
+
+.login-modal__divider::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: #e0e0e0;
+  z-index: 1;
+}
+
+.login-modal__divider span {
+  background: white;
+  padding: 0 16px;
+  position: relative;
+  z-index: 2;
+}
+
+.login-modal__social {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.social-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  background: white;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  color: #333;
+}
+
+.social-button:hover {
+  border-color: #ccc;
+  background: #f9f9f9;
+}
+
+.social-button--google img {
+  width: 18px;
+  height: 18px;
+}
+
+.social-button--facebook {
+  color: #1877f2;
+}
+
+.login-modal__options {
+  border-top: 1px solid #e0e0e0;
+  padding-top: 24px;
+  margin-bottom: 24px;
+}
+
+.login-modal__link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #1976d2;
+  text-decoration: none;
+  font-weight: 500;
+  margin-bottom: 8px;
+  transition: color 0.2s ease;
+}
+
+.login-modal__link:hover {
+  color: #1565c0;
+}
+
+.login-modal__option-text {
+  color: #666;
+  font-size: 13px;
+  margin: 0 0 16px 24px;
+  line-height: 1.4;
+}
+
+.login-modal__footer {
+  text-align: center;
+  padding-top: 16px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.login-modal__footer p {
+  margin: 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.login-modal__switch {
+  background: none;
+  border: none;
+  color: #1976d2;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: underline;
+  font-size: 14px;
+}
+
+.login-modal__switch:hover {
+  color: #1565c0;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .login-modal-overlay {
+    padding: 10px;
+  }
+  
+  .login-modal {
+    max-width: 100%;
+    border-radius: 8px;
+  }
+  
+  .login-modal__header,
+  .login-modal__content {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  
+  .login-modal__title {
+    font-size: 18px;
+  }
+  
+  .social-button {
+    font-size: 13px;
+  }
+}
+
+/* Animation for mobile */
+@media (max-width: 768px) {
+  @keyframes modalSlideIn {
+    from {
+      opacity: 0;
+      transform: translateY(100px) scale(0.95);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+  }
+}

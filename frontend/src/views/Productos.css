@@ -65,7 +65,7 @@
   border: 2px solid #e9ecef;
   color: #666666;
   padding: 12px 24px;
-  border-radius: 25px;
+  border-radius: 8px;
   font-size: 1rem;
   font-weight: 500;
   cursor: pointer;
@@ -95,7 +95,7 @@
 
 .product-card {
   background: #ffffff;
-  border-radius: 16px;
+  border-radius: 6px;
   overflow: hidden;
   transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
   box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
@@ -137,7 +137,7 @@
   top: 15px;
   left: 15px;
   padding: 6px 12px;
-  border-radius: 20px;
+  border-radius: 8px;
   font-size: 0.75rem;
   font-weight: 600;
   text-transform: uppercase;
@@ -232,7 +232,7 @@
   background: linear-gradient(135deg, #2ed573, #2f9155);
   color: #ffffff;
   padding: 8px 12px;
-  border-radius: 20px;
+  border-radius: 8px;
   font-size: 0.8rem;
   font-weight: 700;
   z-index: 2;
@@ -262,7 +262,7 @@
   color: #003366;
   border: none;
   padding: 12px 24px;
-  border-radius: 25px;
+  border-radius: 8px;
   font-weight: 600;
   cursor: pointer;
   transition: all 0.3s ease;
@@ -391,7 +391,7 @@
   color: #ffffff;
   border: none;
   padding: 14px 20px;
-  border-radius: 8px;
+  border-radius: 6px;
   font-weight: 600;
   font-size: 0.95rem;
   cursor: pointer;
@@ -413,7 +413,7 @@
   color: #ffffff;
   border: none;
   padding: 14px 20px;
-  border-radius: 8px;
+  border-radius: 6px;
   font-weight: 600;
   font-size: 0.95rem;
   cursor: pointer;
@@ -435,7 +435,7 @@
   color: #e95e27;
   border: 2px solid #e95e27;
   padding: 16px 32px;
-  border-radius: 30px;
+  border-radius: 8px;
   font-size: 1.1rem;
   font-weight: 600;
   cursor: pointer;

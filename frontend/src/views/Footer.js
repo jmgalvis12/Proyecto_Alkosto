@@ -134,7 +134,7 @@ function Footer() {
                 <p>Somos una empresa colombiana dedicada a brindar las mejores soluciones tecnológicas y electrodomésticos para tu hogar.</p>
               </div>
               <div className="social-media">
-                <h5>Síguenos en:</h5>
+                <a>Síguenos en:</a>
                 <div className="social-links">
                   <a href="#" className="social-link facebook">
                     <FacebookIcon />

@@ -61,7 +61,7 @@ function Productos() {
   const products = [
     {
       id: 1,
-      img: "https://media.aws.alkomprar.com/ymarketingcolcomercio/Alkosto/2025/agosto-alkosto/home/k-n529l2-gris.webp",
+      img: "https://www.alkosto.com/medias/7705946478021-001-750Wx750H?context=bWFzdGVyfGltYWdlc3wxNTc3OHxpbWFnZS93ZWJwfGFEVmtMMmcwTWk4eE5ETTJNRFl6TVRNME5URTRNaTgzTnpBMU9UUTJORGM0TURJeFh6QXdNVjgzTlRCWGVEYzFNRWd8YjE3ZjJlNmYyZDAwYjA1YTYwMjg2ZGFmYmZhZTgzNmUwYzA4ZTliODU4NGZmZTgwOTA1YmYyZTcxMzMwZWNmMw",
       name: "Nevecón KALLEY Side by Side 529 Litros K-N529L2 Gris",
       originalPrice: "$6.199.900",
       price: "$2.859.900",
@@ -75,7 +75,7 @@ function Productos() {
     },
     {
       id: 2,
-      img: "https://media.aws.alkomprar.com/ymarketingcolcomercio/Alkosto/2025/agosto-alkosto/home/k-ld12ge-gris.webp",
+      img: "https://www.alkosto.com/medias/7705946478724-001-750Wx750H?context=bWFzdGVyfGltYWdlc3w2MjM2fGltYWdlL3dlYnB8YUdaaUwyaG1OQzh4TkRZMU56VXdOell5TWprME1pODNOekExT1RRMk5EYzROekkwWHpBd01WODNOVEJYZURjMU1FZ3xmZDU2NDEzMGRiYzRjYTQ0MTBhODUyOGZkM2MwMjQxNTY0NWFhNGU4Yzk0MGYzMjU5NTZkYWY3NDFiYzY2MDMy",
       name: "Lavadora KALLEY Carga Superior 12 Kilos K-LD12GE Gris",
       originalPrice: "$1.999.900",
       price: "$1.199.900",
@@ -89,7 +89,7 @@ function Productos() {
     },
     {
       id: 3,
-      img: "https://media.aws.alkomprar.com/ymarketingcolcomercio/Alkosto/2025/agosto-alkosto/home/tv-samsung-55.webp",
+      img: "https://www.alkosto.com/medias/8806097027584-001-750Wx750H?context=bWFzdGVyfGltYWdlc3wzMzA0NnxpbWFnZS93ZWJwfGFHSTNMMmc0TUM4eE5URXdOamM0T1RVd056RXdNaTg0T0RBMk1EazNNREkzTlRnMFh6QXdNVjgzTlRCWGVEYzFNRWd8MzQ2MjU3ZmRmYjg1Zjg1MjlkZmJhODM5NDA2NGZmODMzZjAxMDUxYTdiMzFiOWEwZmUwYzdjZjI3MDQ3NmYzNQ",
       name: "Smart TV Samsung 55\" UHD 4K UN55CU7000KXZL Negro",
       originalPrice: "$2.299.900",
       price: "$1.599.900",
@@ -103,7 +103,7 @@ function Productos() {
     },
     {
       id: 4,
-      img: "https://media.aws.alkomprar.com/ymarketingcolcomercio/Alkosto/2025/agosto-alkosto/home/iphone-15-128gb.webp",
+      img: "https://www.alkosto.com/medias/195949037351-001-750Wx750H?context=bWFzdGVyfGltYWdlc3wxMTgzOHxpbWFnZS93ZWJwfGFESTNMMmd6TWk4eE5ETTFOak14TkRVeU1UWXpNQzh4T1RVNU5Ea3dNemN6TlRGZk1EQXhYemMxTUZkNE56VXdTQXw3ZWVkZDc1NDlkYWQ0YWNlN2YzN2M4YzkyZGJkYzYxMmRiMzc4NDgzZDYyZDA2MTlkYjA4MTRhM2FjZjhkYjE5",
       name: "iPhone 15 128GB Azul",
       originalPrice: "$4.199.900",
       price: "$3.699.900",
